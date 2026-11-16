@@ -4,7 +4,10 @@ Detailed information on the evolution and sign off for these is contained in [re
 
 ## Record Type 1
 `Description`
->LANG-CODE - HUMAN READABLE DESCRIPTION OF THE RECORD TYPE IN ENGLISH
->EN - For example this recordtype is supposed to to represent this thing and is written in English. Use ISO approved 2-letter language codes.
+>ISO 2-letter LANGUAGE-CODE - HUMAN READABLE DESCRIPTION OF THE RECORD TYPE IN ENGLISH
 
-- If there is a github issue for record types you can add it here.
+- URL to corresponding github issue.
+
+Delete this example when you have added the real ones:
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5dbf12b2-e8a4-42b4-b105-47cd82a295f2" />
+
