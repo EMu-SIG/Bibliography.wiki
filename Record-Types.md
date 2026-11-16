@@ -1,6 +1,6 @@
 # Standard record types
 Detailed information on the evolution and sign off for these is contained in [record type definition issues]() 
-- [original eparties recordtypes - ADD FILE HERE]()
+- [original ebibliograhy recordtypes - ADD FILE HERE]()
 
 ## Record Type 1
 `Description`
