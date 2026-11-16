@@ -1,6 +1,6 @@
 ## Remit
 
-The bibliography module working group original remit was to overhaul to the parties module and in discussion with the community create a proposal for a consolidated base module. Meetings were held between October 2021 and March 2025, with the final proposal formally handed over to Axiell at the LA User Meeting.
+The bibliography module working group original remit was to overhaul to the parties module and in discussion with the community create a proposal for a consolidated base module. Meetings were held between START DATE and END DATE, with the final proposal formally handed over to Axiell at the ADD NAME OF THE USER MEETING User Meeting.
 
 This base module will be the standard module for new clients and existing clients will be given the option to migrate to this new structure.
 
